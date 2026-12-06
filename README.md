@@ -63,6 +63,16 @@ cp -r .opencode/skills/project-companion ~/.config/opencode/skills/
 4. Read the explanation – then go back and make your decision in the main
    agent.
 
+> **Important: use the agent, not just the skill.**
+> The protection against running commands comes from the **agent's
+> permissions** (`bash: deny`, `edit: deny`, …). If you load the skill inside
+> another agent instead – for example by typing `/project-companion` in
+> opencode's default *build* agent – that agent keeps its shell and editing
+> tools. Then only the skill's instructions hold the model back, and a model
+> may stretch them, e.g. by running a "harmless" read-only command such as
+> `ls`. For the read-only guarantee, always switch to the
+> **project-companion** agent first.
+
 ## License
 
 Copyright (c) 2026 Uzuguburul.
