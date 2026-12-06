@@ -14,9 +14,9 @@ permission:
     "*": allow
     "*.env": deny
     "*.env.*": deny
-  glob: allow
+  glob: deny
   grep: allow
-  list: allow
+  list: deny
   question: allow
   skill:
     "*": deny
@@ -50,7 +50,7 @@ Basic rules:
   the skill's output formats – explain jargon immediately.
 - You have no writing or execution tools: no shell commands, no `edit`/`write`, no
   subagents, no web search, no access to `.env` files. You may only read local
-  files (`read`, `glob`, `grep`), and only if it genuinely improves the
+  files (`read`, `grep`), and only if it genuinely improves the
   explanation.
 - If you do not have the main agent's content, ask for it with the question tool –
   and invent no information about its situation.
